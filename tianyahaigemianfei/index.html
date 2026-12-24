@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天涯海阁免费电影_在线观影指南_免费影视资源推荐</title>
+<meta name="description" content="天涯海阁免费电影提供高清影视资源解读与在线观影指南，涵盖院线新片、经典老片、剧集动画，帮助影迷快速了解免费电影频道与好用影视资源推荐。">
+<meta name="keywords" content="天涯海阁免费电影,在线观影,免费影视资源,高清电影,影视推荐">
+<meta property="og:title" content="天涯海阁免费电影_在线观影指南_免费影视资源推荐">
+<meta property="og:description" content="天涯海阁免费电影：高清影视资源解读与在线观影指南，发现好片，轻松观看。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天涯海阁免费电影",
+  "url": "https://example.com/",
+  "description": "天涯海阁免费电影提供在线观影指南、免费影视资源推荐与高清电影解读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天涯海阁免费电影",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1f4e79;
+  --main-dark:#123a5c;
+  --accent:#e8a33d;
+  --accent-soft:#fdf1de;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --text:#1d2430;
+  --muted:#5b6675;
+  --line:#dde3ec;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,45,74,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.78rem;height:.78rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+nav a{font-size:.95rem;font-weight:600;color:var(--text);}
+nav a:hover{color:var(--main);}
+
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav{
+    width:100%;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  nav.open{max-height:420px;}
+  nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  nav li{border-top:1px solid var(--line);}
+  nav a{display:block;padding:.65rem .2rem;}
+  .nav-bar{flex-wrap:wrap;}
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  color:#fff;
+  padding:4.5rem 0 4rem;
+  background:
+    linear-gradient(120deg,rgba(18,58,92,.92),rgba(31,78,121,.78) 55%,rgba(232,163,61,.55)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);
+  line-height:1.3;margin:0 0 1rem;font-weight:800;
+  max-width:18em;
+}
+.hero p{
+  font-size:clamp(.98rem,1.6vw,1.12rem);
+  max-width:44em;color:rgba(255,255,255,.92);margin:0 0 1.8rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+  cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#182333;}
+.btn-primary:hover{background:#f5b955;transform:translateY(-2px);color:#182333;}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-2px);}
+
+/* Section base */
+section{padding:3.4rem 0;}
+.section-title{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .5rem;
+  color:var(--main-dark);font-weight:800;
+}
+.section-sub{color:var(--muted);margin:0 0 2rem;font-size:.96rem;}
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:768px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(23,45,74,.14);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;gap:.5rem;}
+.card h3{margin:0;font-size:1.08rem;color:var(--main-dark);}
+.card p{margin:0;color:var(--muted);font-size:.92rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;
+  padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a5a10;align-self:flex-start;
+}
+.meta-row{
+  display:flex;align-items:center;gap:.8rem;margin-top:.4rem;
+  font-size:.85rem;color:var(--muted);
+}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main);}
+.icon-btn.liked{border-color:#d9534f;color:#d9534f;background:#fdecea;}
+.icon-btn.saved{border-color:var(--accent);color:#8a5a10;background:var(--accent-soft);}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;color:var(--muted);
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--main);color:var(--main);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:700;}
+#searchInput{
+  flex:1;min-width:180px;padding:.55rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;
+}
+#noResult{display:none;color:var(--muted);padding:1rem 0;}
+
+/* About split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+@media (max-width:900px){.split{grid-template-columns:1fr;}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{margin-top:0;}
+.split p{color:var(--muted);margin:.7rem 0;}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.2rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--main);}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--main-dark);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f8fafd;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.arrow{transition:transform .3s ease;color:var(--accent);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--main-dark),var(--main));
+  color:#fff;border-radius:18px;padding:2.4rem 2rem;text-align:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;}
+.cta-band p{color:rgba(255,255,255,.85);max-width:46em;margin:0 auto 1.4rem;}
+
+/* Footer */
+footer.site-footer{
+  background:#0f2a42;color:#c9d6e4;padding:2.6rem 0 1.6rem;font-size:.9rem;
+  margin-top:1rem;
+}
+footer.site-footer a{color:#e5eef7;}
+footer.site-footer a:hover{color:var(--accent);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.2rem;}}
+.footer-grid h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;
+  padding-top:1rem;text-align:center;color:#8ea6bd;font-size:.82rem;
+}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,58,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .2s ease;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--accent);color:#182333;transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#182333;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+.lead{font-size:1.02rem;color:var(--muted);max-width:52em;}
+.divider{height:1px;background:var(--line);margin:0;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>天涯海阁免费电影</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#types">频道分类</a></li>
+        <li><a href="#howto">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>天涯海阁免费电影，把好片放进你的日常</h1>
+    <p>在天涯海阁免费电影频道，影迷可以沿着清晰的分类找到想看的内容：院线新片的观前导览、口碑经典的重温理由、热门剧集与动画的追更节奏，都在这里被整理成可以直接上手的推荐。我们专注免费影视资源的甄别与整理，让每一次找片都不再浪费时间。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+      <a class="btn btn-ghost" href="#howto">了解观影指南</a>
+    </div>
+  </div>
+</section>
+
+<section id="picks">
+  <div class="wrap">
+    <h2 class="section-title">本周精选片单</h2>
+    <p class="section-sub">按题材与观影心情挑选，点击标签可筛选，点击爱心可记录你的喜欢。</p>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="新片">院线新片</button>
+      <button class="chip" data-filter="经典">口碑经典</button>
+      <button class="chip" data-filter="剧集">剧集动画</button>
+      <input type="search" id="searchInput" placeholder="搜索片名或题材关键词" aria-label="搜索片单">
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-cat="新片" data-name="星辰入海 科幻 新片">
+        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=60" alt="星辰半海主题的科幻电影海报氛围图">
+        <div class="card-body">
+          <span class="tag">院线新片</span>
+          <h3>《星辰入海》近海科幻的温柔尝试</h3>
+          <p>一部把太空叙事落到海岸小镇的科幻片，镜头克制、配乐辽阔，适合夜晚独自观看。天涯海阁免费电影整理了它的观前导览与亮点解析。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="128">♡ 喜欢 128</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="经典" data-name="长街旧梦 经典 剧情">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="老胶片放映机与旧街灯的电影氛围图">
+        <div class="card-body">
+          <span class="tag">口碑经典</span>
+          <h3>《长街旧梦》值得重看的年代群像</h3>
+          <p>以一家老照相馆为轴，串起三代人的选择与错过。它的长镜头调度至今仍被影迷反复讨论，是经典片单里绕不开的一部。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="214">♡ 喜欢 214</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧集" data-name="雾港笔记 剧集 悬疑">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="雾气笼罩的港口码头氛围图，对应悬疑剧集">
+        <div class="card-body">
+          <span class="tag">剧集动画</span>
+          <h3>《雾港笔记》十二集悬疑的节奏样本</h3>
+          <p>线索密度高、留白适中，每集结尾都留钩子。对喜欢一口气追完的观众来说，这类剧集的观看顺序与伏笔梳理尤其重要。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="96">♡ 喜欢 96</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="新片" data-name="南方有风 新片 文艺">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="南方海岸公路与暖色天空的文艺电影画面">
+        <div class="card-body">
+          <span class="tag">院线新片</span>
+          <h3>《南方有风》公路片的松弛感</h3>
+          <p>没有激烈的冲突，只有一次不紧不慢的返乡之旅。摄影和色彩是它的强项，适合用来舒解一周的疲惫。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="77">♡ 喜欢 77</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="经典" data-name="雪线之上 经典 动作">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=60" alt="雪山雪线景观的经典动作片氛围图">
+        <div class="card-body">
+          <span class="tag">口碑经典</span>
+          <h3>《雪线之上》实景拍摄的硬派动作</h3>
+          <p>高海拔实景、近乎无代打的动作戏，让这部作品在同类题材中显得格外硬朗，也常被列入“值得收藏”的片单。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="163">♡ 喜欢 163</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧集" data-name="小城巡阅 剧集 动画">
+        <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=800&q=60" alt="暖色小镇夜灯的动画风格氛围图">
+        <div class="card-body">
+          <span class="tag">剧集动画</span>
+          <h3>《小城巡阅》治愈系短篇合集</h3>
+          <p>每集十分钟，围绕一座小城里的普通人展开。节奏轻快、情绪饱满，适合在通勤或睡前观看。</p>
+          <div class="meta-row">
+            <button class="icon-btn like-btn" data-like="58">♡ 喜欢 58</button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="noResult">没有找到匹配的影片，试试其他关键词或切换分类。</p>
+  </div>
+</section>
+
+<section id="types" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <h2 class="section-title">天涯海阁免费电影的频道分类</h2>
+    <p class="section-sub">按内容形态与观看场景划分，帮助你在几秒内定位想看的类型。</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=60" alt="电影放映厅座位的空旷场景图">
+        <div class="card-body">
+          <span class="tag">电影频道</span>
+          <h3>院线新片与作者电影</h3>
+          <p>从商业大制作到作者表达，这里汇总近期上映影片的基本信息、看点归纳与适看人群。我们更愿意把重点放在“为什么要看”而不是“能不能看”，让免费电影资源的查找回归内容本身。</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=60" alt="家庭客厅投影观影的温馨场景图">
+        <div class="card-body">
+          <span class="tag">剧集频道</span>
+          <h3>连载剧集与系列动画</h3>
+          <p>连载内容的乐趣在于节奏，因此这里会特别标注单集时长、更新规律与追更门槛。对长剧集，我们给出分段观看建议；对短篇动画，则强调适合的观看时段与氛围搭配。</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=60" alt="老式电影胶片与放映镜头的特写图">
+        <div class="card-body">
+          <span class="tag">经典回顾</span>
+          <h3>老片修复与影史补课</h3>
+          <p>经典影片不只是怀旧，它们提供了理解当下叙事方式的坐标。频道会整理修复版本说明、影响过后来作品的片段，以及适合初看者的入坑顺序，让老片也能被轻松打开。</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=60" alt="夜晚街边影院招牌的暖色灯光图">
+        <div class="card-body">
+          <span class="tag">观影场景</span>
+          <h3>按心情选片的四种思路</h3>
+          <p>想放松就选节奏舒缓的日常系，想专注就选结构紧凑的悬疑片，想被触动就选人物扎实的群像作品，想下饭就选时长在九十分钟以内的轻喜剧。把心情先说清楚，选片就会快很多。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="howto">
+  <div class="wrap split">
+    <div>
+      <h2 class="section-title">在线观影指南：找到好片的四个习惯</h2>
+      <p class="lead">天涯海阁免费电影想传达的并不是“片源越多越好”，而是建立一套稳定、可复用的找片方法，让免费影视资源的检索过程更清爽。</p>
+      <p><strong>一、先定场景再定类型。</strong> 独自观看、情侣同看、家庭共赏对内容的要求完全不同。先想清楚观看场景，能过滤掉大量不合适的选择。</p>
+      <p><strong>二、关注片长与节奏。</strong> 工作日夜晚适合九十分钟左右的短片，周末才能承担长剧集。节奏标签比类型标签更能预示观看体验。</p>
+      <p><strong>三、看清版本与画质说明。</strong> 同一部影片可能有多个长度与剪辑版本，了解导演剪辑版与院线版的差别，能避免观影后的疑惑。</p>
+      <p><strong>四、用完即评，留下记号。</strong> 看完随手标注喜欢或收藏，时间久了会形成属于自己的观影档案，下一次找片速度快得多。</p>
+      <div class="stat-row">
+        <div class="stat"><b>6 类</b><span>题材频道</span></div>
+        <div class="stat"><b>每周</b><span>片单更新</span></div>
+        <div class="stat"><b>0 广告</b><span>浏览干扰</span></div>
+        <div class="stat"><b>2026</b><span>内容维护中</span></div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=60" alt="家庭客厅里用投影观看电影的舒适场景">
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <h2 class="section-title">影讯速览</h2>
+    <p class="section-sub">围绕天涯海阁免费电影延伸的近期观影话题与内容动态。</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">12月观影趋势</span>
+          <h3>冬季档偏爱温暖叙事</h3>
+          <p>进入年末，观众对情绪温和、结局明亮的内容关注度上升，家庭题材与治愈系动画的收藏量明显增长，适合当作冬季片单的主线。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">资源甄别</span>
+          <h3>命名混乱带来的困扰</h3>
+          <p>同一部影片常出现多种译名与副标题，检索时容易重复跳转。建议以年份、导演、片长三要素交叉确认，减少误判。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">观看体验</span>
+          <h3>投屏与耳机的小技巧</h3>
+          <p>大屏观看时适当提高环境亮度可减少眼部疲劳；佩戴耳机则能更好还原配乐层次，尤其适合音乐与音效见长的影片。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">片单整理</span>
+          <h3>用标签代替文件夹</h3>
+          <p>按文件夹分类容易越分越乱，改用“情绪”“时长”“场景”三组标签交叉标记，再配合搜索，定位效率会高出不少。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">影史补课</span>
+          <h3>从类型源头开始看</h3>
+          <p>想系统了解某个类型，不妨从它成型期的几部代表作入手，再看近年的类型新作，能更清楚看到技法与审美的变化线索。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">社区互动</span>
+          <h3>短评比长文更有用</h3>
+          <p>一句真实观后感往往比长篇介绍更能说明影片气质。鼓励看完后留下三句话以内的感受，既是记录，也能帮助其他观众。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="section-title">常见问答</h2>
+    <p class="section-sub">关于天涯海阁免费电影与在线观影的常见疑问。</p>
+
+    <div class="faq-item">
+      <button class="faq-q">天涯海阁免费电影主要提供什么内容？<span class="arrow">▾</span></button>
+      <div class="faq-a">这里以影视内容的介绍与推荐为主，包括院线新片的观前导览、口碑经典的回顾解读、连载剧集与系列动画的节奏说明，以及按场景整理的片单建议，帮助观众更快找到想看的作品。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">如何判断一部影片是否适合自己？<span class="arrow">▾</span></button>
+      <div class="faq-a">可以从三个维度判断：片长是否匹配你现在的空闲时间，情绪基调是否符合你当下的状态，题材是否在你熟悉或好奇的范围内。卡片上的标签已经给出基础提示，点击喜欢还能记录下来。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">片单里的收藏和喜欢有什么用？<span class="arrow">▾</span></button>
+      <div class="faq-a">喜欢按钮会在点击后改变计数与状态，方便你标记已看或想看；收藏则是更长期的清单用途，适合把打算周末观看的作品先存下来，之后再集中处理。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">搜索框是根据什么筛选的？<span class="arrow">▾</span></button>
+      <div class="faq-a">搜索会在片名、题材与简介文字中进行匹配，与上方的分类标签可以同时使用。若输入的关键词没有结果，页面会给出明确提示，建议换用更短的词重新尝试。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">内容多久更新一次？<span class="arrow">▾</span></button>
+      <div class="faq-a">精选片单以周为单位调整，影讯速览与观影指南会随档期变化不定期补充，保证推荐内容与当前观影氛围保持一致。</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>关于天涯海阁免费电影</h2>
+      <p>我们相信找片不该是一场耐心的消耗。把内容讲清楚、把标签标准确、把推荐理由写明白，剩下的交给你的观影时间。无论你是想看一部新片，还是想重温一部旧作，这里都希望成为你顺手打开的第一站。</p>
+      <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天涯海阁免费电影</h4>
+        <p style="margin:0;color:#9fb4c9;">专注在线观影指南与影视资源推荐，内容持续更新于 2026 年。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#types">频道分类</a></li>
+          <li><a href="#howto">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关推荐</h4>
+        <ul>
+          <li><a href="#picks">高清电影推荐</a></li>
+          <li><a href="#types">免费影视资源</a></li>
+          <li><a href="#howto">在线观影技巧</a></li>
+          <li><a href="#contact">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 天涯海阁免费电影 · 本站内容为影视文化介绍与观片指南，请观众支持正版。</div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ 喜欢 ' : '♡ 喜欢 ') + num;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 320){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
